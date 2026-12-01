@@ -580,8 +580,12 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 .dock.i18n .in{grid-template-columns:1fr 1fr .8fr}.dock.i18n .btn{padding:0 6px;white-space:nowrap}
 .addr-ko{display:block;font-size:13px;color:var(--panel-sub);margin-top:4px}
 </style>
-<style id="hdr-resp">/* 2026-12-02 태블릿(721~860px) 상단 메뉴 두 줄 꺾임 정리 — 861px 이상·720px 이하 화면은 그대로 */
-@media (min-width:721px) and (max-width:860px){.top nav{gap:12px;font-size:13px}.top nav a{white-space:nowrap}.top .wrap{gap:10px}}
+<style id="resp-fix">/* 2026-12-02 반응형 보정: 태블릿 메뉴 꺾임, 320px 하단 버튼, 좁은 화면 표 */
+.top nav a,.dock .btn{white-space:nowrap}
+@media (min-width:721px) and (max-width:840px){.top nav{display:none}}
+@media (min-width:841px) and (max-width:1000px){.top nav{gap:14px;font-size:13.5px}}
+@media (max-width:360px){.dock .in{gap:6px}.dock .btn{font-size:13px;padding:0 6px}}
+@media (max-width:600px){.freq{font-size:14px}.freq th,.freq td{padding:10px 6px}.freq th{letter-spacing:.02em}}
 </style>
 </head>
 <body>

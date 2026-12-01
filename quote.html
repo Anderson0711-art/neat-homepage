@@ -412,6 +412,13 @@ fieldset.step{border:0;padding:0;margin:0;min-width:0}
 @media (max-width:420px){.grid3{grid-template-columns:1fr 1fr 1fr}.opt span{font-size:14px;padding:10px}}
 @media (prefers-reduced-motion:reduce){.q-prog i{transition:none}}
 </style>
+<style id="resp-fix">/* 2026-12-02 반응형 보정: 태블릿 메뉴 꺾임, 320px 하단 버튼, 좁은 화면 표 */
+.top nav a,.dock .btn{white-space:nowrap}
+@media (min-width:721px) and (max-width:840px){.top nav{display:none}}
+@media (min-width:841px) and (max-width:1000px){.top nav{gap:14px;font-size:13.5px}}
+@media (max-width:360px){.dock .in{gap:6px}.dock .btn{font-size:13px;padding:0 6px}}
+@media (max-width:600px){.freq{font-size:14px}.freq th,.freq td{padding:10px 6px}.freq th{letter-spacing:.02em}}
+</style>
 </head>
 <body>
 <header class="top">
